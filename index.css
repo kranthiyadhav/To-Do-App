@@ -1,0 +1,75 @@
+/* Style for entire webpage */
+body {
+    background-color: #838a95;
+    font-family: Arial;
+}
+
+/* Style for main container */
+.container {
+    width: 400px;
+    margin: 100px auto;
+    background-color: rgb(192, 135, 163);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Display heading in center */
+h1 {
+    text-align: center;
+}
+
+/* Arrange input and button in a row */
+form {
+    display: flex;
+    gap: 10px;
+}
+
+/* Style for input field */
+input {
+    flex: 1;
+    padding: 10px;
+}
+
+/* Common style for all buttons */
+button {
+    padding: 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Background color for Add Task button */
+form button {
+    background-color: rgb(18, 43, 84);
+}
+
+/* Remove default padding from list */
+ul {
+    padding: 0;
+}
+
+/* Style for each task */
+li {
+    list-style: none;
+    background-color: #81b1aa;
+    margin-top: 10px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Allow task text to take available space */
+li span {
+    flex: 1;
+}
+
+/* Background color for Edit button */
+.edit {
+    background-color: rgb(93, 177, 60);
+}
+
+/* Background color for Delete button */
+.delete {
+    background-color: rgb(227, 78, 78);
+}
